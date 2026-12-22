@@ -1,0 +1,9 @@
+check,failures
+trees without a plot,0
+conditions without a plot,0
+trees without a matching condition,0
+live trees with negative carbon,0
+condition proportions outside 0-1,0
+plots in the evaluation assigned twice,0
+units whose stratum weights do not add up,0
+strata whose plot count differs from P2POINTCNT,0

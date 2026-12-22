@@ -1,0 +1,445 @@
+{
+ "evalid": 52501,
+ "database_checks": [
+  {
+   "check": "trees without a plot",
+   "failures": 0
+  },
+  {
+   "check": "conditions without a plot",
+   "failures": 0
+  },
+  {
+   "check": "trees without a matching condition",
+   "failures": 0
+  },
+  {
+   "check": "live trees with negative carbon",
+   "failures": 0
+  },
+  {
+   "check": "condition proportions outside 0-1",
+   "failures": 0
+  },
+  {
+   "check": "plots in the evaluation assigned twice",
+   "failures": 0
+  },
+  {
+   "check": "units whose stratum weights do not add up",
+   "failures": 0
+  },
+  {
+   "check": "strata whose plot count differs from P2POINTCNT",
+   "failures": 0
+  }
+ ],
+ "regions": [
+  {
+   "region": "Delta",
+   "forest_acres": 2256182.4382,
+   "forest_acres_se": 48988.2304,
+   "carbon_Mt": 74.4131,
+   "carbon_Mt_se": 2.4769,
+   "t_per_acre": 32.9818,
+   "t_per_acre_se": 1.0496,
+   "carbon_MtCO2e": 272.8479,
+   "carbon_pct_se": 3.3285
+  },
+  {
+   "region": "Rest of state",
+   "forest_acres": 16586816.458,
+   "forest_acres_se": 93884.1277,
+   "carbon_Mt": 487.6818,
+   "carbon_Mt_se": 5.3227,
+   "t_per_acre": 29.4018,
+   "t_per_acre_se": 0.3046,
+   "carbon_MtCO2e": 1788.1667,
+   "carbon_pct_se": 1.0914
+  },
+  {
+   "region": "Arkansas",
+   "forest_acres": 18842998.8962,
+   "forest_acres_se": 105896.5351,
+   "carbon_Mt": 562.0949,
+   "carbon_Mt_se": 5.8708,
+   "t_per_acre": 29.8304,
+   "t_per_acre_se": 0.2956,
+   "carbon_MtCO2e": 2061.0146,
+   "carbon_pct_se": 1.0444
+  }
+ ],
+ "delta_types": [
+  {
+   "group": "Oak / gum / cypress",
+   "plots": 186,
+   "forest_acres": 844289.6822,
+   "forest_acres_se": 54961.9099,
+   "carbon_Mt": 34.6535,
+   "carbon_Mt_se": 2.6272,
+   "t_per_acre": 41.0446,
+   "t_per_acre_se": 1.832,
+   "carbon_pct_se": 7.5814
+  },
+  {
+   "group": "Elm / ash / cottonwood",
+   "plots": 135,
+   "forest_acres": 551581.7826,
+   "forest_acres_se": 47777.9149,
+   "carbon_Mt": 14.7228,
+   "carbon_Mt_se": 1.6486,
+   "t_per_acre": 26.6919,
+   "t_per_acre_se": 2.0245,
+   "carbon_pct_se": 11.1973
+  },
+  {
+   "group": "Oak / hickory",
+   "plots": 130,
+   "forest_acres": 569984.4252,
+   "forest_acres_se": 47221.7426,
+   "carbon_Mt": 18.3278,
+   "carbon_Mt_se": 1.7609,
+   "t_per_acre": 32.1549,
+   "t_per_acre_se": 1.5947,
+   "carbon_pct_se": 9.6079
+  },
+  {
+   "group": "Loblolly / shortleaf pine",
+   "plots": 38,
+   "forest_acres": 181758.3829,
+   "forest_acres_se": 29714.7545,
+   "carbon_Mt": 4.4031,
+   "carbon_Mt_se": 0.9008,
+   "t_per_acre": 24.2249,
+   "t_per_acre_se": 3.1768,
+   "carbon_pct_se": 20.4584
+  },
+  {
+   "group": "Oak / pine",
+   "plots": 13,
+   "forest_acres": 58783.3449,
+   "forest_acres_se": 17436.5684,
+   "carbon_Mt": 1.9978,
+   "carbon_Mt_se": 0.7372,
+   "t_per_acre": 33.9867,
+   "t_per_acre_se": 7.3126,
+   "carbon_pct_se": 36.8995
+  },
+  {
+   "group": "Other",
+   "plots": 3,
+   "forest_acres": 14502.3749,
+   "forest_acres_se": 8714.0666,
+   "carbon_Mt": 0.2911,
+   "carbon_Mt_se": 0.1703,
+   "t_per_acre": 20.0724,
+   "t_per_acre_se": 2.9425,
+   "carbon_pct_se": 58.4983
+  },
+  {
+   "group": "Nonstocked",
+   "plots": 11,
+   "forest_acres": 35282.4455,
+   "forest_acres_se": 12130.9004,
+   "carbon_Mt": 0.0169,
+   "carbon_Mt_se": 0.0085,
+   "t_per_acre": 0.4796,
+   "t_per_acre_se": 0.185,
+   "carbon_pct_se": 50.0418
+  }
+ ],
+ "delta_owners": [
+  {
+   "owner": "Private",
+   "forest_acres": 1788325.2488,
+   "forest_acres_se": 61708.1012,
+   "carbon_Mt": 54.1545,
+   "carbon_Mt_se": 2.5386,
+   "t_per_acre": 30.2822,
+   "t_per_acre_se": 1.1101
+  },
+  {
+   "owner": "Public",
+   "forest_acres": 467857.1894,
+   "forest_acres_se": 46040.3397,
+   "carbon_Mt": 20.2586,
+   "carbon_Mt_se": 2.2952,
+   "t_per_acre": 43.3007,
+   "t_per_acre_se": 2.5712
+  }
+ ],
+ "evalidator": {
+  "status": "EVALIDator unavailable on 2026-12-22: JSONDecodeError"
+ },
+ "scenarios": {
+  "stands": 412,
+  "acres_represented": 1705452.0990095888,
+  "avg100_growth_only": 332.395280323252,
+  "avg100_baseline": 204.09883153623477,
+  "avg100_extended": 264.20844267561233,
+  "diff_mean": 60.10961113937751,
+  "diff_ci90": [
+   56.04919829698236,
+   64.15819113165591
+  ],
+  "uncertainty_pct": 6.745171596494815,
+  "deduction_pct": 0.0,
+  "credited_per_acre": 60.10961113937751,
+  "start_t_co2e_per_acre": 161.4471849980929,
+  "baseline_year0_after_cut": 133.88125747675156
+ },
+ "scenario_by_group": [
+  {
+   "group": "Oak / gum / cypress",
+   "stands": 136.0,
+   "acres": 548350.358,
+   "baseline": 205.2367,
+   "extended": 289.4528,
+   "growth_only": 378.7004,
+   "diff": 84.216
+  },
+  {
+   "group": "Oak / hickory",
+   "stands": 116.0,
+   "acres": 498726.0837,
+   "baseline": 214.4607,
+   "extended": 249.8644,
+   "growth_only": 309.6495,
+   "diff": 35.4037
+  },
+  {
+   "group": "Elm / ash / cottonwood",
+   "stands": 110.0,
+   "acres": 433676.088,
+   "baseline": 188.2192,
+   "extended": 251.4005,
+   "growth_only": 316.8789,
+   "diff": 63.1813
+  },
+  {
+   "group": "Loblolly / shortleaf pine",
+   "stands": 36.0,
+   "acres": 163435.338,
+   "baseline": 208.6196,
+   "extended": 261.4131,
+   "growth_only": 300.1418,
+   "diff": 52.7935
+  },
+  {
+   "group": "Oak / pine",
+   "stands": 11.0,
+   "acres": 46761.8564,
+   "baseline": 207.6363,
+   "extended": 259.056,
+   "growth_only": 309.3218,
+   "diff": 51.4197
+  },
+  {
+   "group": "Other",
+   "stands": 3.0,
+   "acres": 14502.3749,
+   "baseline": 217.2428,
+   "extended": 234.0964,
+   "growth_only": 265.6395,
+   "diff": 16.8536
+  }
+ ],
+ "trajectories": [
+  {
+   "scenario": "baseline",
+   "t": 0,
+   "t_co2e_per_acre": 133.8813
+  },
+  {
+   "scenario": "baseline",
+   "t": 10,
+   "t_co2e_per_acre": 153.1999
+  },
+  {
+   "scenario": "baseline",
+   "t": 20,
+   "t_co2e_per_acre": 183.5081
+  },
+  {
+   "scenario": "baseline",
+   "t": 30,
+   "t_co2e_per_acre": 203.6561
+  },
+  {
+   "scenario": "baseline",
+   "t": 40,
+   "t_co2e_per_acre": 217.1947
+  },
+  {
+   "scenario": "baseline",
+   "t": 50,
+   "t_co2e_per_acre": 227.5108
+  },
+  {
+   "scenario": "baseline",
+   "t": 60,
+   "t_co2e_per_acre": 231.8297
+  },
+  {
+   "scenario": "baseline",
+   "t": 70,
+   "t_co2e_per_acre": 230.5118
+  },
+  {
+   "scenario": "baseline",
+   "t": 80,
+   "t_co2e_per_acre": 224.0614
+  },
+  {
+   "scenario": "baseline",
+   "t": 90,
+   "t_co2e_per_acre": 212.5187
+  },
+  {
+   "scenario": "baseline",
+   "t": 100,
+   "t_co2e_per_acre": 227.2147
+  },
+  {
+   "scenario": "extended",
+   "t": 0,
+   "t_co2e_per_acre": 161.4472
+  },
+  {
+   "scenario": "extended",
+   "t": 10,
+   "t_co2e_per_acre": 213.8556
+  },
+  {
+   "scenario": "extended",
+   "t": 20,
+   "t_co2e_per_acre": 232.0652
+  },
+  {
+   "scenario": "extended",
+   "t": 30,
+   "t_co2e_per_acre": 235.3233
+  },
+  {
+   "scenario": "extended",
+   "t": 40,
+   "t_co2e_per_acre": 265.7297
+  },
+  {
+   "scenario": "extended",
+   "t": 50,
+   "t_co2e_per_acre": 300.6925
+  },
+  {
+   "scenario": "extended",
+   "t": 60,
+   "t_co2e_per_acre": 288.0036
+  },
+  {
+   "scenario": "extended",
+   "t": 70,
+   "t_co2e_per_acre": 270.3861
+  },
+  {
+   "scenario": "extended",
+   "t": 80,
+   "t_co2e_per_acre": 285.3096
+  },
+  {
+   "scenario": "extended",
+   "t": 90,
+   "t_co2e_per_acre": 312.1921
+  },
+  {
+   "scenario": "extended",
+   "t": 100,
+   "t_co2e_per_acre": 341.288
+  },
+  {
+   "scenario": "growth_only",
+   "t": 0,
+   "t_co2e_per_acre": 161.4472
+  },
+  {
+   "scenario": "growth_only",
+   "t": 10,
+   "t_co2e_per_acre": 213.8556
+  },
+  {
+   "scenario": "growth_only",
+   "t": 20,
+   "t_co2e_per_acre": 273.7582
+  },
+  {
+   "scenario": "growth_only",
+   "t": 30,
+   "t_co2e_per_acre": 313.9907
+  },
+  {
+   "scenario": "growth_only",
+   "t": 40,
+   "t_co2e_per_acre": 341.4972
+  },
+  {
+   "scenario": "growth_only",
+   "t": 50,
+   "t_co2e_per_acre": 361.7272
+  },
+  {
+   "scenario": "growth_only",
+   "t": 60,
+   "t_co2e_per_acre": 377.2637
+  },
+  {
+   "scenario": "growth_only",
+   "t": 70,
+   "t_co2e_per_acre": 389.621
+  },
+  {
+   "scenario": "growth_only",
+   "t": 80,
+   "t_co2e_per_acre": 399.9625
+  },
+  {
+   "scenario": "growth_only",
+   "t": 90,
+   "t_co2e_per_acre": 408.0455
+  },
+  {
+   "scenario": "growth_only",
+   "t": 100,
+   "t_co2e_per_acre": 415.1792
+  }
+ ],
+ "fvs_failures": 0,
+ "table_rows": [
+  {
+   "table": "plot",
+   "rows": 46655
+  },
+  {
+   "table": "cond",
+   "rows": 56648
+  },
+  {
+   "table": "tree",
+   "rows": 937165
+  },
+  {
+   "table": "pop_eval",
+   "rows": 98
+  },
+  {
+   "table": "pop_estn_unit",
+   "rows": 1191
+  },
+  {
+   "table": "pop_stratum",
+   "rows": 3120
+  },
+  {
+   "table": "pop_plot_stratum_assgn",
+   "rows": 470386
+  }
+ ]
+}
